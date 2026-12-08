@@ -9,10 +9,14 @@ Personal Project For Android Analysis
 
 **Selecting the Right Tools** - A variety of software tools are essential for mobile forensics. These range from commercial forensic suites to custom scripts that assist in automating data extraction and analysis processes.
 
-**Root Access**	- Rooting the device to gain complete access to all data. This step is essential to bypass security restrictions and ensure no data is overlooked during the forensic analysis.
+-----------------------------------------------------------------------------------------------------------------------------
 
-**Acquisition**	- Extracting data from the device while maintaining its integrity and preventing any alterations.
+**Steps and Description**
 
-**Analysis**	- Examining the data to identify relevant information.
+_**Root Access**_	- Rooting the device to gain complete access to all data. This step is essential to bypass security restrictions and ensure no data is overlooked during the forensic analysis.
 
-**Reporting** - Documenting the findings and the process in a clear, detailed, and reproducible manner.
+_**Acquisition**_	- Extracting data from the device while maintaining its integrity and preventing any alterations.
+
+_**Analysis**_	- Examining the data to identify relevant information.
+
+_**Reporting**_ - Documenting the findings and the process in a clear, detailed, and reproducible manner.
