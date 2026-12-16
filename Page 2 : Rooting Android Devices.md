@@ -40,9 +40,13 @@ CREATE TABLE credentials (id INTEGER PRIMARY KEY, username TEXT, password TEXT);
 sqlite> select * from credentials;
 
 1|bob@evilcorp.com|password123
+
 2|john2@evilcorp.com|my_evil_pass!@#
+
 3|ethan@evilcorp.com|HTB{r00t_d4t@_retriev3d!}
+
 4|max@evilcorp.com|4_Str0ng_P@sSw0rd!
+
 
 sqlite> 
 
