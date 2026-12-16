@@ -39,6 +39,7 @@ sqlite> .schema credentials
 CREATE TABLE credentials (id INTEGER PRIMARY KEY, username TEXT, password TEXT);
 
 sqlite> select * from credentials;
+
 1|bob@evilcorp.com|password123
 2|john2@evilcorp.com|my_evil_pass!@#
 3|ethan@evilcorp.com|HTB{r00t_d4t@_retriev3d!}
@@ -48,6 +49,7 @@ sqlite>
 
 
 <img width="950" height="338" alt="image" src="https://github.com/user-attachments/assets/36df026d-5b18-44d6-bbdb-bf2e1d976f1d" />
+
 
 
 <img width="757" height="283" alt="image" src="https://github.com/user-attachments/assets/720bd96f-f69d-469a-a8d6-a0d65419fa35" />
