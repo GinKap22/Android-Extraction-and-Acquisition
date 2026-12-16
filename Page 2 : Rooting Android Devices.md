@@ -27,7 +27,6 @@ C:\Users\gener\AndroidStudioProjects\HTB\rootAVD>sqlite3 calllog.db "SELECT * FR
 
 
 
-
 C:\Users\gener\AppData\Local\Android\Sdk\HTBPasswordManager#>sqlite3 securevault.db
 SQLite version 3.50.6 2025-09-22 18:50:24
 Enter ".help" for usage hints.
