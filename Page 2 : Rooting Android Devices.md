@@ -32,9 +32,11 @@ SQLite version 3.50.6 2025-09-22 18:50:24
 Enter ".help" for usage hints.
 
 sqlite> .tables
+
 android_metadata  credentials     
 
 sqlite> .schema credentials
+
 CREATE TABLE credentials (id INTEGER PRIMARY KEY, username TEXT, password TEXT);
 
 sqlite> select * from credentials;
